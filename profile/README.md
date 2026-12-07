@@ -41,7 +41,7 @@ Noir Studios is a development studio building several projects at once, from rol
 </tr>
 <tr>
 <td align="center"><a href="https://github.com/NoirStudiosDev/Retro-Community"><img src="https://cnorapp.github.io/badges/project-retro-community.svg?v=2" alt="Retro Community" /></a></td>
-<td>یه سرور رول‌پلی FiveM. · A FiveM roleplay server, resources, configs and full server backup.</td>
+<td>یه سرور رول‌پلی FiveM با سیستم‌ها و اسکریپت‌های کاملاً اختصاصی خودمون. · A FiveM roleplay server built on our own exclusive scripts and systems.</td>
 </tr>
 <tr>
 <td align="center"><a href="https://cnorapp.github.io/"><img src="https://cnorapp.github.io/badges/project-cnor.svg?v=2" alt="CNor" /></a></td>
